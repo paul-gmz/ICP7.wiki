@@ -10,7 +10,7 @@ Cassandra is an independent column based No SQL tool where you can create key-sp
 ![](https://github.com/paul-gmz/ICP7/blob/master/documentation/1.PNG)
 * `select lastname, salary from emp where jobtitle='clerk' allow filtering;` displays lastname and salary of the employees if their jobtitle is clerk. I received 2 records. As I inserted few employee records whose title is clerk.
 ![](https://github.com/paul-gmz/ICP7/blob/master/documentation/2.PNG)
-* `select lastname, jobtitle and salary from emp where hiredate='2000-02-18' allow filtering;` displays lastname, jobtitle, salary of the employees whose hiredate is 2000-02-18.
+* `select lastname, jobtitle and salary from emp where hiredate='2000-02-18' allow filtering;` displays lastname, jobtitle, salary of the employees if the hiredate is 2000-02-18.
 ![](https://github.com/paul-gmz/ICP7/blob/master/documentation/3.PNG)
 * `select lastname, salary from emp;` displays lastname and salary of all the employees.
 ![](https://github.com/paul-gmz/ICP7/blob/master/documentation/4.PNG)
