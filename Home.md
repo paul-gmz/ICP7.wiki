@@ -14,7 +14,7 @@ Cassandra is an independent column based No SQL tool where you can create key-sp
 ![](https://github.com/paul-gmz/ICP7/blob/master/documentation/3.PNG)
 * `select lastname, salary from emp;` displays lastname and salary of all the employees.
 ![](https://github.com/paul-gmz/ICP7/blob/master/documentation/4.PNG)
-* `select lastname, salary, managerid from emp where salary=45000 allow filtering;` displays lastname, salary and managerid of the employees whose salary is equal to 45000
+* `select lastname, salary, managerid from emp where salary=45000 allow filtering;` displays lastname, salary and managerid of the employees if their salary is equal to 45000
 ![](https://github.com/paul-gmz/ICP7/blob/master/documentation/5.PNG)
 
 ### Bonus Question 
