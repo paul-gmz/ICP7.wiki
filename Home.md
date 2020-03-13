@@ -25,4 +25,7 @@ Cassandra is an independent column based No SQL tool where you can create key-sp
 * `select firstLetterUpper(lastname) as lastname, length(lastname) as lengthOfLastname from emp where lastname LIKE 'G%';` displays lastname in "Name" (1st letter capital, rest of the letter lowercase) format and length of the lastname if lastnames starts with G.
 ![](https://github.com/paul-gmz/ICP7/blob/master/documentation/bonus.PNG) 
 ## Limitation/Issues
+I was having some issues while creating custom functions and index but after doing some research and looking at the documents i figured it out. 
 ## References
+https://docs.datastax.com/en/dse/5.1/cql/cql/cql_reference/cql_commands/cqlCreateIndex.html
+https://docs.datastax.com/en/dse/5.1/cql/cql/cql_reference/cql_commands/cqlCreateFunction.html
